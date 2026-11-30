@@ -1,0 +1,1 @@
+# como-n-o-ficar-de-recupera-o
